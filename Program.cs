@@ -5,8 +5,10 @@ class Program
     // Верните n! = 1 * 2 * ... * n (0! = 1)
     static long Factorial(int n)
     {
-        // TODO: напишите решение здесь
-        return 0;
+        long result = 1;
+        for (int i = 2; i <= n; i++)
+            result *= i;
+        return result;
     }
 
     static void Main()
